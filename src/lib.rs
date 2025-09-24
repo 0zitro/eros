@@ -29,7 +29,7 @@ pub use error_union::IntoUnionResult;
 /// Similar to anonymous unions / enums in languages that support type narrowing.
 pub use error_union::ErrorUnion;
 
-pub use type_set::{E1, E2, E3, E4, E5, E6, E7, E8, E9};
+pub use type_set::{E0, E1, E2, E3, E4, E5, E6, E7, E8, E9};
 
 /* ------------------------- Helpers ----------------------- */
 
@@ -48,3 +48,8 @@ pub struct Cons<Head, Tail>(core::marker::PhantomData<Head>, Tail);
 #[doc(hidden)]
 #[derive(Debug)]
 pub struct Recurse<Tail>(Tail);
+
+
+pub mod util {
+  pub use super::type_set::{TypeSet, TupleForm};
+}
